@@ -1,0 +1,4 @@
+﻿  file.c
+C:\Users\User\source\repos\lab-13\lab-13\file.c(27,19): warning C4013: toupper: нет определения; предполагается "extern" с возвратом типа "int"
+C:\Users\User\source\repos\lab-13\lab-13\file.c(52,50): warning C4013: tolower: нет определения; предполагается "extern" с возвратом типа "int"
+  lab-13.vcxproj -> C:\Users\User\source\repos\lab-13\x64\Debug\lab-13.exe
