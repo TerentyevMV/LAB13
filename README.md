@@ -1,4 +1,4 @@
 # LAB13
-![Блок-схема алгоритма](scheme.jpg)
+![Блок-схема алгоритма](sch.jpg)
 
- [Ссылка на блок-схему](https://app.diagrams.net/#G1pRWnVfoHdKWJChye87_GUtwodOjRtiQn#%7B%22pageId%22%3A%22page0%22%7D)
+ [Ссылка на блок-схему](https://app.diagrams.net/#G19cfkgt7aYek9yjVkKpYOacHuxEmgMRut#%7B%22pageId%22%3A%22page3%22%7D)
